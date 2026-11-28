@@ -151,8 +151,7 @@ class _NoticeBodyState extends State<NoticeBody> {
                     word-break: break-all;
                   }
                   p {
-                    margin-top: 1rem;
-                    margin-bottom: 1rem;
+                    margin: 0;
                   }
                   a {
                     color: ${Palette.grayText.css};
