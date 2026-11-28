@@ -19,8 +19,9 @@ class HiveSettingRepository
   }
 
   @override
-  Future<Language> getLanguage() async {
-    return Language.values.byName(_data.language);
+  Future<Language?> getLanguage() async {
+    // The stored value can be a device locale like jp, which has no Language.
+    return Language.values.asNameMap()[_box.get(_boxKey)?.language];
   }
 
   @override
